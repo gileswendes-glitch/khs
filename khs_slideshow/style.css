@@ -1,0 +1,100 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9; 
+    color: #111; /* Darker text for more impact */
+    text-align: center;
+}
+
+/* Header Styling */
+header {
+    background-color: #004a7c; 
+    color: white;
+    padding: 30px 0; /* More padding for a large screen */
+    margin-bottom: 40px;
+}
+
+header h1 {
+    font-weight: 900; /* Extra bold */
+    font-size: 2.5em; /* Larger header text */
+}
+
+.school-logo {
+    width: 120px; /* Larger logo */
+    height: auto;
+    display: block;
+    margin: 0 auto 15px;
+}
+
+/* Slideshow Container - Wider for Large Screen */
+.slideshow-container {
+    max-width: 1200px; /* Increased max width */
+    position: relative;
+    margin: auto;
+    background-color: white;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2); /* More prominent shadow */
+    border-radius: 10px;
+    overflow: hidden; 
+}
+
+/* Slide Content */
+.slide-content {
+    padding: 60px 40px; 
+    height: 400px; /* Taller slide for large display */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.slide-content h2 {
+    color: #cc0000; 
+    font-weight: 800; /* Very bold headings */
+    font-size: 2.2em; /* Larger headings */
+    margin-bottom: 20px;
+}
+
+.slide-content p, .slide-content li {
+    font-size: 1.4em; /* Significantly larger body text */
+    font-weight: 600; /* Bolder body text */
+    line-height: 1.5;
+}
+
+.slide-content ul {
+    list-style: none;
+    padding: 0;
+}
+
+/* Hide the slides by default */
+.mySlides {
+    display: none;
+}
+
+/* Fading animation - Slower and smoother */
+.fade {
+    animation-name: fade;
+    animation-duration: 2.5s; /* Increased duration for smoother fade */
+}
+
+@keyframes fade {
+    from {opacity: 0.1} /* Start almost invisible */
+    to {opacity: 1}
+}
+
+/* Dots/Indicators */
+.dot {
+    cursor: pointer;
+    height: 18px;
+    width: 18px;
+    margin: 0 8px;
+    background-color: #bbb;
+    border-radius: 50%;
+    display: inline-block;
+    transition: background-color 0.6s ease;
+}
+
+.active, .dot:hover {
+    background-color: #004a7c; 
+}
